@@ -9,8 +9,9 @@ import (
 	grpcserver "mark3tplac3-auth-service/internal/grpc/server"
 	"mark3tplac3-auth-service/internal/repository"
 	"mark3tplac3-auth-service/internal/service"
-	"mark3tplac3-shared/pb/authpb"
 	"net"
+
+	"github.com/vasune/mark3tplac3-shared/pb/authpb"
 
 	"github.com/jackc/pgx/v5/pgxpool"
 	"google.golang.org/grpc"

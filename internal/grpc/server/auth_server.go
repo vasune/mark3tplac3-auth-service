@@ -4,7 +4,8 @@ import (
 	"context"
 	"mark3tplac3-auth-service/internal/service"
 	"mark3tplac3-auth-service/internal/utils"
-	"mark3tplac3-shared/pb/authpb"
+
+	"github.com/vasune/mark3tplac3-shared/pb/authpb"
 )
 
 type AuthServer struct {

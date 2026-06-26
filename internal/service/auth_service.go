@@ -6,7 +6,8 @@ import (
 	"fmt"
 	authjwt "mark3tplac3-auth-service/internal/jwt"
 	"mark3tplac3-auth-service/internal/repository"
-	"mark3tplac3-shared/pb/userpb"
+
+	"github.com/vasune/mark3tplac3-shared/pb/userpb"
 
 	"github.com/google/uuid"
 	"golang.org/x/crypto/bcrypt"

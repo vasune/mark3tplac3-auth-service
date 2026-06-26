@@ -1,7 +1,7 @@
 package grpcclient
 
 import (
-	"mark3tplac3-shared/pb/userpb"
+	"github.com/vasune/mark3tplac3-shared/pb/userpb"
 
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
